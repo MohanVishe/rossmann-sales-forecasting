@@ -7,6 +7,8 @@
 
 [Dataset (Kaggle competition)](https://www.kaggle.com/competitions/rossmann-store-sales/data) · [Walkthrough of the 2023 version (video)](https://youtu.be/iNL6wr-eEA0)
 
+**Project page:** [mohanvishe.vercel.app/projects/rossmann-sales-forecasting](https://mohanvishe.vercel.app/projects/rossmann-sales-forecasting) · more projects at [mohanvishe.vercel.app](https://mohanvishe.vercel.app)
+
 ---
 
 ## The problem
